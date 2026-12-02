@@ -1,0 +1,32 @@
+# Compilation
+*.class
+target/
+build/
+out/
+
+# Maven / Gradle
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+
+# Secrets et configuration locale
+.env
+.env.*
+*.local.properties
+application-local.*
+
+# OS
+.DS_Store
+Thumbs.db
