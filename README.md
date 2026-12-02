@@ -1,7 +1,2 @@
-# Dashboard
-
-Dashboard personnel, utilisé au quotidien et construit pour apprendre :
-Spring, déploiement, monitoring, IA en production.
-
-> Projet en cours de démarrage. La stack et l'architecture seront décidées
-> en phase 0 et documentées dans `docs/adr/`.
+# dashboard
+Personal all-in-one dashboard: todos, groceries, calendar and an integrated Claude chat. Spring Boot, React, FastAPI. Built as a learning project.
